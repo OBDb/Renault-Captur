@@ -1,0 +1,8 @@
+command_id: DA15.15.22FD84
+test_cases:
+- expected_values:
+    CAPTUR_IAT_SENS_V: 0.04898
+  response: 18DAF1150562FD840141
+- expected_values:
+    CAPTUR_IAT_SENS_V: 0.08011
+  response: 18DAF1150562FD84020D

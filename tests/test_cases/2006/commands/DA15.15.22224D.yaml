@@ -1,0 +1,11 @@
+command_id: DA15.15.22224D
+test_cases:
+- expected_values:
+    CAPTUR_PWM_CTRL_APPLIED: 8.82
+  response: 18DAF1150562224D0372
+- expected_values:
+    CAPTUR_PWM_CTRL_APPLIED: 11.87
+  response: 18DAF1150562224D04A3
+- expected_values:
+    CAPTUR_PWM_CTRL_APPLIED: 12.03
+  response: 18DAF1150562224D04B3

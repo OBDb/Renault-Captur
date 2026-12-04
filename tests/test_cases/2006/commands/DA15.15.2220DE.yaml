@@ -1,0 +1,11 @@
+command_id: DA15.15.2220DE
+test_cases:
+- expected_values:
+    CAPTUR_AAT_DA15: 10
+  response: 18DAF115056220DE0B0E
+- expected_values:
+    CAPTUR_AAT_DA15: 10.2
+  response: 18DAF115056220DE0B10
+- expected_values:
+    CAPTUR_AAT_DA15: 10.5
+  response: 18DAF115056220DE0B13

@@ -1,0 +1,5 @@
+command_id: DA15.15.2230DB
+test_cases:
+- expected_values:
+    CAPTUR_DRIVEN_DIST_SINCE: 67449.968
+  response: 18DAF115076230DB04053470

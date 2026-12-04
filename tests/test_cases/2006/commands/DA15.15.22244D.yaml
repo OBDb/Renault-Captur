@@ -1,0 +1,11 @@
+command_id: DA15.15.22244D
+test_cases:
+- expected_values:
+    CAPTUR_INLET_THROTTLE_UP_T: 25.9
+  response: 18DAF1150562244D0BAD
+- expected_values:
+    CAPTUR_INLET_THROTTLE_UP_T: 27.5
+  response: 18DAF1150562244D0BBD
+- expected_values:
+    CAPTUR_INLET_THROTTLE_UP_T: 29.4
+  response: 18DAF1150562244D0BD0

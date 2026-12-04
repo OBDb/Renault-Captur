@@ -1,0 +1,5 @@
+command_id: DA15.15.2220C4
+test_cases:
+- expected_values:
+    CAPTUR_RAW_BOOST_P_SENS: 1021
+  response: 18DAF115056220C403FD

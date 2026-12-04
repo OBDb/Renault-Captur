@@ -1,0 +1,5 @@
+command_id: DA15.15.2225D4
+test_cases:
+- expected_values:
+    CAPTUR_AIR_FLAP_SET_POINT: 20
+  response: 18DAF115046225D433

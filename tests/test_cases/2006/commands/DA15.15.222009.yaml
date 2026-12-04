@@ -1,0 +1,8 @@
+command_id: DA15.15.222009
+test_cases:
+- expected_values:
+    CAPTUR_ATMOSPHERIC_P_DA15: 1022
+  response: 18DAF1150562200903FE
+- expected_values:
+    CAPTUR_ATMOSPHERIC_P_DA15: 1024
+  response: 18DAF115056220090400

@@ -1,0 +1,11 @@
+command_id: DA15.15.22245E
+test_cases:
+- expected_values:
+    CAPTUR_ENG_AIR_LOAD: 0
+  response: 18DAF1150562245E0000
+- expected_values:
+    CAPTUR_ENG_AIR_LOAD: 0.00409
+  response: 18DAF1150562245E0043
+- expected_values:
+    CAPTUR_ENG_AIR_LOAD: 0.5625
+  response: 18DAF1150562245E2400
