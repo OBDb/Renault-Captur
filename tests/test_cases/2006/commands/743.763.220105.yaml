@@ -1,0 +1,5 @@
+command_id: 743.763.220105
+test_cases:
+- expected_values:
+    CAPTUR_CONS_MEASUREMENT: 0
+  response: '7630462010500'

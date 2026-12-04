@@ -1,0 +1,8 @@
+command_id: 74D.76D.2196|fc=1,din=C0
+test_cases:
+- expected_values:
+    CAPTUR_ALTERNATOR_TYPE: 7
+  response: |-
+    76D101261960F870707
+    76D2107070707070707
+    76D2207070707070707

@@ -1,0 +1,8 @@
+command_id: DA15.15.2230DC
+test_cases:
+- expected_values:
+    CAPTUR_FUEL_CONS_SINCE_LAST: 0.11
+  response: 18DAF115076230DC0000006E
+- expected_values:
+    CAPTUR_FUEL_CONS_SINCE_LAST: 0.115
+  response: 18DAF115076230DC00000073

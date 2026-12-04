@@ -1,0 +1,8 @@
+command_id: DA15.15.222422
+test_cases:
+- expected_values:
+    CAPTUR_AMOUNT_AIR_PUMPED: 0
+  response: 18DAF115056224220000
+- expected_values:
+    CAPTUR_AMOUNT_AIR_PUMPED: 10.9
+  response: 18DAF1150562242200DA

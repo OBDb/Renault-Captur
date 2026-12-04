@@ -1,0 +1,8 @@
+command_id: DA15.15.22224E
+test_cases:
+- expected_values:
+    CAPTUR_ANGULAR_POS_EXH_VVTC: 0
+  response: 18DAF1150562224E0000
+- expected_values:
+    CAPTUR_ANGULAR_POS_EXH_VVTC: 0.06
+  response: 18DAF1150562224E0003

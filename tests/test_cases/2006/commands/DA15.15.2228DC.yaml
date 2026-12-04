@@ -1,0 +1,8 @@
+command_id: DA15.15.2228DC
+test_cases:
+- expected_values:
+    CAPTUR_ALTERNATOR_V_SET: 10.6
+  response: 18DAF115056228DC0424
+- expected_values:
+    CAPTUR_ALTERNATOR_V_SET: 15.27
+  response: 18DAF115056228DC05F7

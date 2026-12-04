@@ -246,7 +246,7 @@
   "signals": [
     {"id": "CAPTUR_COMPUTER_CALIBRATION", "path": "Engine", "fmt": {"bix": 144, "len": 8, "max": 255, "unit": "scalar" }, "name": "Computer calibration"}
   ]},
-{ "hdr": "743", "cmd": {"22": "0207"}, "freq": 30, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "743", "cmd": {"22": "0207"}, "freq": 30, "dbgfilter": { "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "CAPTUR_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
   ]},
@@ -286,31 +286,31 @@
   "signals": [
     {"id": "CAPTUR_OIL_CHANGE_RANGE_CURRENT", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil change range/current value in months"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0104"}, "freq": 30,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0104"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_DIST_UNITS", "path": "Trips", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Distance units"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0105"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0105"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_CONS_MEASUREMENT", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Consumption measurement units"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0106"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0106"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ADAC_DISPLAY_TYPE", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Trip computer display type"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0201"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0201"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_OIL_CHANGE_INTERVAL_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change interval in km"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0202"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0202"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_OIL_CHANGE_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil change frequency in days"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0203"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0203"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_OIL_CHANGE_RANGE_CURRENT_KM", "path": "Trips", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change range/current value in km"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0204"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0204"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_OIL_SERVICE_INTERVAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil service interval in days"}
   ]},
@@ -318,15 +318,15 @@
   "signals": [
     {"id": "CAPTUR_MAINTENANCE_AUTONOMY", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Maintenance autonomy interval in km"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020C"}, "freq": 3600,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "020C"}, "freq": 3600, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_MAINTENANCE_AUTONOMY_INTERVAL_DAYS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maintenance autonomy interval in days"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020D"}, "freq": 3600,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "020D"}, "freq": 3600, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_MAINTENANCE_AUTONOMY_CURRENT_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Maintenance autonomy/current value in km"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020E"}, "freq": 3600,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "020E"}, "freq": 3600, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_MAINTENANCE_AUTONOMY_CURRENT_DAYS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maintenance autonomy/current value days"}
   ]},
@@ -334,11 +334,11 @@
   "signals": [
     {"id": "CAPTUR_OIL_P_SWITCH_743", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Oil pressure switch"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "2201"}, "freq": 30,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "2201"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_CURRENT_FLI", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "liters" }, "name": "Current fuel level"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "2203"}, "freq": 30,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "2203"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_FLI_DISPLAYED", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "liters" }, "name": "Fuel level displayed"}
   ]},
@@ -391,7 +391,7 @@
     {"id": "CAPTUR_PASS_COMP_HEATING_2",    "path": "Engine", "fmt": {"bix": 70, "len": 1, "max": 1,                           "unit": "scalar"  }, "name": "Pass comp. heating relay 2 control"},
     {"id": "CAPTUR_PASS_COMP_HEATING_1",    "path": "Engine", "fmt": {"bix": 71, "len": 1, "max": 1,                           "unit": "offon"   }, "name": "Pass comp. heating relay 1 control"}
   ]},
-{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "cmd": {"21": "02"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ENG_TYPE", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine type"}
   ]},
@@ -413,7 +413,7 @@
     {"id": "CAPTUR_UCH_REQ_INJ_OR_UPC",   "path": "Engine",       "fmt": {"bix": 128, "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Request to injection or power switching unit, body control"},
     {"id": "CAPTUR_ENG_FAN_HIGH_SPD",     "path": "Movement",     "fmt": {"bix": 320, "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Engine fan high speed relay control"}
   ]},
-{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "96"}, "freq": 1,
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "cmd": {"21": "96"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ALTERNATOR_TYPE", "path": "Engine", "fmt": {"bix": 64, "len": 8, "max": 255, "unit": "scalar" }, "name": "Alternator type"}
   ]},
@@ -2591,55 +2591,55 @@
   "signals": [
     {"id": "CAPTUR_FAULT_FINDING_VERSION_7E1_2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fault finding version"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2006"}, "freq": 30,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2006"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_TOT_VEH_DIST", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Total vehicle distance"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2009"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2009"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ATMOSPHERIC_P_DA15", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Atmospheric pressure"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "208E"}, "freq": 0.25,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "208E"}, "freq": 0.25, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_CURRENT_GEAR_ENGAGED", "path": "Transmission", "fmt": { "len": 8, "max": 250, "min": -5, "add": -5, "unit": "scalar" }, "name": "Current gear engaged"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "20C4"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "20C4"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_RAW_BOOST_P_SENS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Raw boost pressure from sensor"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "20DE"}, "freq": 5,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "20DE"}, "freq": 5, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_AAT_DA15", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Ambient temperature"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "224D"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "224D"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_PWM_CTRL_APPLIED", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Control applied to the driver of the exhaust VVTC solenoid valve, PWM"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "224E"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "224E"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ANGULAR_POS_EXH_VVTC", "path": "Engine", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "scalar" }, "name": "Angular position of the exhaust VVTC system"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "224F"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "224F"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ANGULAR_POS_TGT_EXH", "path": "Engine", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "scalar" }, "name": "Angular position target of the exhaust VVTC system"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2255"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2255"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_FILTERED_ANGULAR_POS", "path": "Engine", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "scalar" }, "name": "Filtered angular position of the exhaust VVTC system"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2422"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2422"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_AMOUNT_AIR_PUMPED", "path": "Engine", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "unknown" }, "name": "Amount of air pumped into cylinder"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2448"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2448"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_P_BEFORE_TURBINE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Pressure before turbine"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "244D"}, "freq": 5,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "244D"}, "freq": 5, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_INLET_THROTTLE_UP_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Inlet throttle upstream temperature"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "245E"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "245E"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ENG_AIR_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 3.99, "mul": 0.0000610352, "unit": "scalar" }, "name": "Engine air load"}
   ]},
@@ -2647,15 +2647,15 @@
   "signals": [
     {"id": "CAPTUR_SLOW_ADAPTATIVE_TERM", "path": "Engine", "fmt": { "len": 16, "max": 49.99, "min": -50, "mul": 0.001525902, "add": -50, "unit": "percent" }, "name": "Slow adaptative term of the wastegate control"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "251E"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "251E"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_RAW_UEGO_AIR_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 1.99, "mul": 0.0000305176, "unit": "scalar" }, "name": "Raw UEGO air fuel ratio measurement"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "25D4"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "25D4"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_AIR_FLAP_SET_POINT", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 0.392156863, "unit": "percent" }, "name": "Air flap set point"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "287B"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "287B"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_FINAL_ALCOHOL", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 0.001525902, "unit": "percent" }, "name": "Final alcohol adaptive"}
   ]},
@@ -2663,43 +2663,43 @@
   "signals": [
     {"id": "CAPTUR_MEMORIZED_VARIABLE", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "liters" }, "name": "Memorized variable of the fuel level"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2887"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2887"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_PWM_FUEL_PMP", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Of fuel pump actuator, PWM"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "28DC"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "28DC"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ALTERNATOR_V_SET", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Alternator voltage set-point"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "28E1"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "28E1"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ALTERNATOR_LOAD_DA15", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 0.392156863, "unit": "percent" }, "name": "Alternator load"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2958"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "2958"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "Battery state of charge"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "30D8"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "30D8"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_TOT_SUM_ENG_ON_TIME_H", "path": "Engine", "fmt": { "len": 32, "max": 596523, "min": -596523, "div": 3600, "sign": true, "unit": "hours" }, "name": "Total sum of the engine on time, h"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "30DB"}, "freq": 30,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "30DB"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_DRIVEN_DIST_SINCE", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Driven distance since the last successful regeneration"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "30DC"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "30DC"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_FUEL_CONS_SINCE_LAST", "path": "Fuel", "fmt": { "len": 32, "max": 2147483, "min": -2147483, "div": 1000, "sign": true, "unit": "liters" }, "name": "Fuel consumption since the last regeneration"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "30DD"}, "freq": 30,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "30DD"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ENG_ON_TIME_SINCE", "path": "Engine", "fmt": { "len": 32, "max": 5965, "min": -5965, "div": 360000, "sign": true, "unit": "hours" }, "name": "Engine on time since the last regeneration"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "30DE"}, "freq": 30,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "30DE"}, "freq": 30, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_ENG_OPERATION_TIME", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "hours" }, "name": "Engine operation time since the last successful regeneration"}
   ]},
-{ "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "FD84"}, "freq": 1,
+{ "hdr": "DA15", "rax": "15", "cmd": {"22": "FD84"}, "freq": 1, "dbgfilter": { "from": 2007 },
   "signals": [
     {"id": "CAPTUR_IAT_SENS_V", "path": "Battery", "fmt": { "len": 16, "max": 9.99, "mul": 5, "div": 32768, "unit": "volts" }, "name": "Intake air temperature sensor voltage"}
   ]},

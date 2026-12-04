@@ -1,0 +1,8 @@
+command_id: DA15.15.2230DD
+test_cases:
+- expected_values:
+    CAPTUR_ENG_ON_TIME_SINCE: 0.07383
+  response: 18DAF115076230DD000067D2
+- expected_values:
+    CAPTUR_ENG_ON_TIME_SINCE: 0.08974
+  response: 18DAF115076230DD00007E33

@@ -1,0 +1,5 @@
+command_id: DA15.15.222006
+test_cases:
+- expected_values:
+    CAPTUR_TOT_VEH_DIST: 67450
+  response: 18DAF1150662200601077A

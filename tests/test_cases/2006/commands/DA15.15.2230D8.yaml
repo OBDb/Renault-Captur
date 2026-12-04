@@ -1,0 +1,8 @@
+command_id: DA15.15.2230D8
+test_cases:
+- expected_values:
+    CAPTUR_TOT_SUM_ENG_ON_TIME_H: 1233.38944
+  response: 18DAF115076230D80043C08A
+- expected_values:
+    CAPTUR_TOT_SUM_ENG_ON_TIME_H: 1233.39861
+  response: 18DAF115076230D80043C0AB

@@ -1,0 +1,8 @@
+command_id: DA15.15.222448
+test_cases:
+- expected_values:
+    CAPTUR_P_BEFORE_TURBINE: 1030
+  response: 18DAF115056224480406
+- expected_values:
+    CAPTUR_P_BEFORE_TURBINE: 1032
+  response: 18DAF115056224480408

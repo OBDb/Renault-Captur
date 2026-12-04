@@ -1,0 +1,8 @@
+command_id: DA15.15.22251E
+test_cases:
+- expected_values:
+    CAPTUR_RAW_UEGO_AIR_FUEL: 0.99609
+  response: 18DAF1150562251E7F80
+- expected_values:
+    CAPTUR_RAW_UEGO_AIR_FUEL: 1
+  response: 18DAF1150562251E8000

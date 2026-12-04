@@ -1,0 +1,5 @@
+command_id: DA15.15.22208E
+test_cases:
+- expected_values:
+    CAPTUR_CURRENT_GEAR_ENGAGED: 0
+  response: 18DAF1150462208E05

@@ -1,0 +1,8 @@
+command_id: DA15.15.2230DE
+test_cases:
+- expected_values:
+    CAPTUR_ENG_OPERATION_TIME: 0
+  response: 18DAF115076230DE000067D2
+- expected_values:
+    CAPTUR_ENG_OPERATION_TIME: 0
+  response: 18DAF115076230DE00007E1F

@@ -1,0 +1,8 @@
+command_id: DA15.15.2228E1
+test_cases:
+- expected_values:
+    CAPTUR_ALTERNATOR_LOAD_DA15: 38.82353
+  response: 18DAF115046228E163
+- expected_values:
+    CAPTUR_ALTERNATOR_LOAD_DA15: 99.60784
+  response: 18DAF115046228E1FE

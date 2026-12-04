@@ -1,0 +1,5 @@
+command_id: DA15.15.222958
+test_cases:
+- expected_values:
+    CAPTUR_BAT_ST_CHG: 69
+  response: 18DAF115046229588A
