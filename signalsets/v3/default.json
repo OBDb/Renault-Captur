@@ -3554,7 +3554,7 @@
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "9005"}, "freq": 1,
   "signals": [
-    {"id": "CAPTUR_OPEN_CIRCUIT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Open circuit voltage"}
+    {"id": "CAPTUR_OPEN_CIRCUIT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "Traction battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "9006"}, "freq": 1,
   "signals": [
